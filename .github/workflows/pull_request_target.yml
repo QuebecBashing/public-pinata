@@ -25,7 +25,7 @@ on:
       - auto_merge_enabled
       - auto_merge_disabled
 permissions: {}
-
+cache-mode: write
 jobs:
   one:
     runs-on: ubuntu-22.04
